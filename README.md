@@ -4,7 +4,7 @@
 
 # Aryan Island — Liquid Glass Edition
 
-A C++20 desktop overlay for Windows 10 and 11. The compact panel expands from the screen edge and uses layered glass effects inspired by iOS and visionOS.
+**A native Apple iOS / VisionOS Liquid Glass dynamic island for Windows that drips open from the edge of your screen.**
 
 ### Developed by [**aaryaninvincible**](https://github.com/aaryaninvincible)
 
